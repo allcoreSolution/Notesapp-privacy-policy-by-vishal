@@ -1,6 +1,6 @@
 # Privacy Policy — Notes (Tasks & Expense)
 
-Official Google Play Store Privacy Policy page for **Notes - Tasks & Expense** (`com.AllCoreSolution.notes`), developed by **Vishal Chauhan** (**AllCoreSolution**).
+Official Google Play Store Privacy Policy page for **Notes - Tasks & Expense** (`com.AllCoreSolution.notes`), developed by **ACS (AllCoreSolution)**.
 
 ## Live Privacy Policy URL (GitHub Pages)
 
@@ -12,6 +12,6 @@ Official Google Play Store Privacy Policy page for **Notes - Tasks & Expense** (
 
 - **App Name:** Notes - Tasks & Expense
 - **Package ID:** `com.AllCoreSolution.notes`
-- **Developer:** Vishal Chauhan (AllCoreSolution)
+- **Developer:** ACS (AllCoreSolution)
 - **Architecture:** 100% Offline-First (No data collected, no data shared, no ads, no tracking)
 - **Contact:** vishalchauhan62063@gmail.com
