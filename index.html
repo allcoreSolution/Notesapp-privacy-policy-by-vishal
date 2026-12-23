@@ -70,6 +70,35 @@
       display: inline-block;
     }
 
+    .nav-tabs {
+      display: inline-flex;
+      gap: 8px;
+      background: rgba(255, 253, 245, 0.85);
+      padding: 5px;
+      border-radius: 999px;
+      border: 1px solid var(--card-border);
+    }
+
+    .nav-tab {
+      display: inline-block;
+      padding: 6px 16px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text-secondary);
+      text-decoration: none;
+    }
+
+    .nav-tab.active {
+      background: linear-gradient(90deg, #FFD233, #F5A600);
+      color: #1A1202;
+    }
+
+    .nav-tab:hover:not(.active) {
+      background: var(--amber-soft);
+      text-decoration: none;
+    }
+
     .card {
       background: var(--card-bg);
       border: 1px solid var(--card-border);
@@ -237,6 +266,11 @@
         <span class="brand-dot" aria-hidden="true"></span>
         <span>Notes — Tasks &amp; Expense • AllCoreSolution</span>
       </div>
+      <br />
+      <nav class="nav-tabs" aria-label="Policy Navigation">
+        <a class="nav-tab active" href="./index.html">Privacy Policy</a>
+        <a class="nav-tab" href="./delete-data.html">Data Deletion Policy</a>
+      </nav>
     </div>
 
     <article class="card">
@@ -253,7 +287,7 @@
         <span class="meta-chip">App: Notes - Tasks &amp; Expense</span>
         <span class="meta-chip">Package: com.AllCoreSolution.notes</span>
         <span class="meta-chip">Developer: ACS (AllCoreSolution)</span>
-        <span class="meta-chip">Last Updated: December 22, 2026</span>
+        <span class="meta-chip">Last Updated: December 23, 2026</span>
       </div>
 
       <section class="summary-box" aria-label="Privacy Summary">
@@ -324,6 +358,10 @@
           <strong>Notes - Tasks &amp; Expense</strong> permanently removes all locally saved app data from your device.
         </li>
       </ul>
+      <p>
+        For complete step-by-step instructions, please visit our dedicated
+        <a href="./delete-data.html">Account &amp; Data Deletion Policy</a> page.
+      </p>
 
       <h2><span class="num">6</span> Data Security</h2>
       <p>
